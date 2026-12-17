@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Luyện gõ phím điện thoại — Lộ trình 5 cấp độ, đo WPM &amp; 2 trò chơi</title>
+  <meta name="description" content="Ứng dụng luyện gõ phím điện thoại trên Android: lộ trình 5 cấp độ, kiểm tra tốc độ WPM 6 hạng, luyện lỗi sai thông minh, nhập tệp văn bản và 2 trò chơi phản xạ. Hoạt động ngoại tuyến, dữ liệu lưu cục bộ." />
+  <meta name="theme-color" content="#0b0e17" />
+  <meta name="author" content="Đại Mộng Trường Sinh" />
+
+  <!-- Favicon & App Icons -->
+  <link rel="icon" href="./assets/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32.png" />
+  <link rel="apple-touch-icon" href="./assets/icon-192.png" />
+
+  <link rel="canonical" href="https://tuysinhmong-tsm.github.io/" />
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://tuysinhmong-tsm.github.io/" />
+  <meta property="og:site_name" content="Luyện gõ phím điện thoại — Typing Mobile" />
+  <meta property="og:title" content="Luyện gõ phím điện thoại — Lộ trình 5 cấp độ, đo WPM &amp; 2 trò chơi" />
+  <meta property="og:description" content="Lộ trình 5 cấp độ từ cơ bản đến nâng cao, kiểm tra tốc độ WPM 6 hạng, luyện lỗi sai thông minh &amp; 2 trò chơi phản xạ trên Android." />
+  <meta property="og:image" content="https://tuysinhmong-tsm.github.io/assets/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Luyện gõ phím điện thoại — Typing Mobile" />
+  <meta property="og:locale" content="vi_VN" />
+  <meta property="og:locale:alternate" content="en_US" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Luyện gõ phím điện thoại — Typing Mobile" />
+  <meta name="twitter:description" content="Luyện gõ phím điện thoại trên Android với lộ trình 5 cấp độ, kiểm tra WPM &amp; 2 trò chơi phản xạ." />
+  <meta name="twitter:image" content="https://tuysinhmong-tsm.github.io/assets/og-image.jpg" />
+
+  <!-- Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="./styles.css" />
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MobileApplication",
+    "name": "Luyện gõ phím điện thoại",
+    "alternateName": "Typing Mobile",
+    "url": "https://tuysinhmong-tsm.github.io/",
+    "operatingSystem": "Android",
+    "softwareVersion": "1.1.0",
+    "applicationCategory": "EducationalApplication",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "VND"
+    },
+    "author": {
+      "@type": "Organization",
+      "name": "Đại Mộng Trường Sinh",
+      "email": "tuysinhmong@gmail.com"
+    },
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.tdh.typingmobile"
+  }
+  </script>
+</head>
+<body>
+  <!-- ==================== 1. HEADER ==================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">
+        <img class="brand-icon" src="./assets/icon-128.webp" alt="Luyện gõ phím điện thoại" width="128" height="128" />
+        <span class="brand-name" data-i18n="brandName">Luyện gõ phím điện thoại</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#features" data-i18n="navFeatures">Tính năng</a>
+        <a href="#roadmap" data-i18n="navRoadmap">Lộ trình</a>
+        <a href="#gallery" data-i18n="navGallery">Giao diện</a>
+        <a href="#privacy" data-i18n="navPrivacy">Riêng tư</a>
+        <a href="#faq" data-i18n="navFaq">FAQ</a>
+        <a href="https://tuysinhmong-tsm.github.io/privacy-policy/" target="_blank" rel="noopener noreferrer" data-privacy-link data-i18n="navPolicy">Chính sách bảo mật</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn" data-lang="vi" aria-pressed="true">VI</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+
+        <a class="btn btn-primary btn-sm header-cta-desktop" href="https://play.google.com/store/apps/details?id=com.tdh.typingmobile" target="_blank" rel="noopener noreferrer" data-i18n="navDownload">Tải trên CH Play</a>
+
+        <button type="button" id="menu-toggle" class="menu-toggle" aria-expanded="false" aria-controls="mobile-menu" data-i18n-aria="menuToggleAria" aria-label="Mở menu điều hướng">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="4" y1="7" x2="20" y2="7" />
+            <line x1="4" y1="12" x2="20" y2="12" />
+            <line x1="4" y1="17" x2="20" y2="17" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-menu" class="mobile-menu">
+      <div class="mobile-menu-links">
+        <a href="#features" data-i18n="navFeatures">Tính năng</a>
+        <a href="#roadmap" data-i18n="navRoadmap">Lộ trình</a>
+        <a href="#gallery" data-i18n="navGallery">Giao diện</a>
+        <a href="#privacy" data-i18n="navPrivacy">Riêng tư</a>
+        <a href="#faq" data-i18n="navFaq">FAQ</a>
+        <a href="https://tuysinhmong-tsm.github.io/privacy-policy/" target="_blank" rel="noopener noreferrer" data-privacy-link data-i18n="navPolicy">Chính sách bảo mật</a>
+      </div>
+      <a class="btn btn-primary btn-full" href="https://play.google.com/store/apps/details?id=com.tdh.typingmobile" target="_blank" rel="noopener noreferrer" data-i18n="navDownload">Tải trên CH Play</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ==================== 2. HERO ==================== -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-badge">
+            <span class="badge-dot" aria-hidden="true"></span>
+            <span data-i18n="heroBadge">Android · Song ngữ Việt / Anh · Miễn phí</span>
+          </div>
+
+          <h1 class="hero-title">
+            <span data-i18n="heroTitlePrefix">Luyện gõ phím điện thoại </span><span class="accent" data-i18n="heroTitleAccent">nhanh và chuẩn xác</span><span data-i18n="heroTitleSuffix"> mỗi ngày</span>
+          </h1>
+
+          <p class="hero-lead" data-i18n="heroLead">
+            Ứng dụng luyện gõ bài bản dành riêng cho màn hình cảm ứng: lộ trình 5 cấp độ có bài tổng kết chấm sao, kiểm tra tốc độ WPM, luyện từ hay gõ sai và 2 trò chơi phản xạ — hoạt động mượt cả khi ngoại tuyến.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary btn-play" href="https://play.google.com/store/apps/details?id=com.tdh.typingmobile" target="_blank" rel="noopener noreferrer">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M3.609 1.814L13.792 12 3.61 22.186a1.52 1.52 0 0 1-.61-1.225V3.039c0-.508.248-.956.609-1.225z" fill="#38BDF8" />
+                <path d="M17.207 8.585L13.792 12l3.415 3.415 3.854-2.185c.715-.406.715-1.454 0-1.86l-3.854-2.785z" fill="#FBBF24" />
+                <path d="M3.609 22.186L13.792 12l3.415 3.415-12.14 6.885c-.558.316-1.158.187-1.458-.114z" fill="#FB7185" />
+                <path d="M17.207 8.585L5.067 1.7c-.558-.316-1.158-.187-1.458.114L13.792 12l3.415-3.415z" fill="#34D399" />
+              </svg>
+              <span class="play-btn-text">
+                <span class="play-btn-sub" data-i18n="ctaPlaySub">Tải miễn phí trên</span>
+                <span class="play-btn-main" data-i18n="ctaPlayMain">Google Play</span>
+              </span>
+            </a>
+
+            <a class="btn btn-secondary" href="#features" data-i18n="ctaExplore">Xem tính năng</a>
+          </div>
+
+          <ul class="hero-pills">
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+              <span data-i18n="heroPill1">Không cần tài khoản</span>
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+              <span data-i18n="heroPill2">Hoạt động ngoại tuyến</span>
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+              <span data-i18n="heroPill3">Dữ liệu lưu trên máy</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero-visual">
+          <div class="shot-frame hero-shot">
+            <img id="hero-screen-img" src="./assets/screens/vi/home.webp" alt="Giao diện ứng dụng Luyện gõ phím điện thoại" width="520" height="1167" fetchpriority="high" />
+          </div>
+
+          <div class="hero-switch" role="group" aria-label="Preview screens">
+            <button type="button" class="chip-btn" data-hero-screen="home" aria-pressed="true" data-i18n="heroScreenHome">Trang chủ</button>
+            <button type="button" class="chip-btn" data-hero-screen="practice" aria-pressed="false" data-i18n="heroScreenPractice">Luyện gõ</button>
+            <button type="button" class="chip-btn" data-hero-screen="speedtest" aria-pressed="false" data-i18n="heroScreenSpeed">Đo WPM</button>
+            <button type="button" class="chip-btn" data-hero-screen="defense" aria-pressed="false" data-i18n="heroScreenGame">Trò chơi</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. HIGHLIGHTS STRIP ==================== -->
+    <section class="highlights-strip" aria-label="Highlights">
+      <div class="container">
+        <div class="highlights-grid">
+          <div class="highlight-card">
+            <div class="highlight-num roadmap" data-i18n="stat1Num">5 cấp độ</div>
+            <div class="highlight-label" data-i18n="stat1Label">Lộ trình bài bản kèm bài tổng kết chấm sao</div>
+          </div>
+          <div class="highlight-card">
+            <div class="highlight-num teal" data-i18n="stat2Num">6 hạng WPM</div>
+            <div class="highlight-label" data-i18n="stat2Label">Kiểm tra gõ từ 15s, 30s, 60s và 120s</div>
+          </div>
+          <div class="highlight-card">
+            <div class="highlight-num rose" data-i18n="stat3Num">6 nhóm lỗi</div>
+            <div class="highlight-label" data-i18n="stat3Label">Tự động gom và ôn đúng từ hay gõ sai</div>
+          </div>
+          <div class="highlight-card">
+            <div class="highlight-num orange" data-i18n="stat4Num">2 trò chơi</div>
+            <div class="highlight-label" data-i18n="stat4Label">Bảo vệ thành &amp; Lái xe vượt ải</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. CORE FEATURES (TABS) ==================== -->
+    <section id="features" class="section section-band">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow" data-i18n="featuresEyebrow">Tính năng chính</div>
+          <h2 class="section-title" data-i18n="featuresTitle">Đầy đủ công cụ để gõ điện thoại mượt hơn mỗi ngày</h2>
+          <p class="section-desc" data-i18n="featuresDesc">Từ bài học nền tảng, luyện lỗi sai, kiểm tra tốc độ cho đến trò chơi và thống kê — tất cả gọn gàng trong một ứng dụng nhẹ, dễ dùng.</p>
+        </div>
+
+        <div class="tab-bar" role="tablist" aria-label="Feature categories">
+          <button type="button" class="tab-btn" role="tab" aria-selected="true" aria-controls="panel-practice" data-i18n="tabPractice">Luyện tập &amp; Lỗi sai</button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-speed" data-i18n="tabSpeed">Kiểm tra tốc độ</button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-games" data-i18n="tabGames">2 Trò chơi</button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-stats" data-i18n="tabStats">Thống kê &amp; Thói quen</button>
+        </div>
+
+        <!-- Tab 1: Practice & Error Repair -->
+        <div id="panel-practice" class="feature-panel active" role="tabpanel">
+          <div>
+            <div class="panel-kicker blue" data-i18n="p1Kicker">Luyện tập tự do &amp; sửa lỗi</div>
+            <h3 class="panel-title" data-i18n="p1Title">Phản hồi tức thì từng ký tự, tập trung đúng điểm yếu</h3>
+            <p class="panel-desc" data-i18n="p1Desc">Tô màu đúng/sai trực tiếp theo từng nhịp gõ, kèm âm thanh gõ phím và rung nhẹ khi sai (có thể bật/tắt tùy ý). Hỗ trợ đầy đủ tiếng Việt và tiếng Anh.</p>
+            <ul class="feature-list">
+              <li class="feature-item">
+                <h4 data-i18n="p1Card1Title">Luyện lỗi sai thông minh</h4>
+                <p data-i18n="p1Card1Desc">Tự động tổng hợp các từ hay gõ nhầm theo 6 loại lỗi: thiếu ký tự, thừa ký tự, sai ký tự, sai dấu, sai hoa/thường và sai khoảng trắng; hỗ trợ ẩn hoặc khôi phục từ.</p>
+              </li>
+              <li class="feature-item">
+                <h4 data-i18n="p1Card2Title">Thư viện văn bản 10 chủ đề</h4>
+                <p data-i18n="p1Card2Desc">Gồm Đời sống, Khoa học, Công nghệ, Giáo dục, Văn học, Lịch sử, Thiên nhiên, Xã hội, Sức khỏe và Văn hóa — lọc theo độ khó, độ dài và đánh dấu yêu thích.</p>
+              </li>
+              <li class="feature-item">
+                <h4 data-i18n="p1Card3Title">Văn bản tự chọn &amp; nhập tệp</h4>
+                <p data-i18n="p1Card3Desc">Nhập, dán đoạn văn của riêng bạn hoặc mở tệp TXT, DOCX, DOC, PDF, MD, HTML... trực tiếp trên máy để luyện đúng nội dung cần dùng.</p>
+              </li>
+              <li class="feature-item">
+                <h4 data-i18n="p1Card4Title">Song ngữ Việt &amp; Anh tách biệt</h4>
+                <p data-i18n="p1Card4Desc">Chuyển đổi linh hoạt giữa tiếng Việt và tiếng Anh mà vẫn giữ nguyên tiến độ, lịch sử, thống kê lỗi và kỷ lục riêng của từng ngôn ngữ.</p>
+              </li>
+            </ul>
+          </div>
+          <div class="panel-visual">
+            <div class="shot-frame panel-shot">
+              <img src="./assets/screens/vi/practice.webp" data-screen="practice" alt="Màn hình luyện gõ trực tiếp" width="520" height="1167" loading="lazy" />
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab 2: Speed Tests -->
+        <div id="panel-speed" class="feature-panel" role="tabpanel">
+          <div>
+            <div class="panel-kicker teal" data-i18n="p2Kicker">Đo tốc độ &amp; độ chính xác</div>
+            <h3 class="panel-title" data-i18n="p2Title">Hai chế độ kiểm tra tốc độ WPM rõ ràng, minh bạch</h3>
+            <p class="panel-desc" data-i18n="p2Desc">Theo dõi năng lực gõ thực tế với đồng hồ WPM trực quan, tiêu chí qua bài hiển thị rõ trước khi bấm giờ và lưu chi tiết sau mỗi lượt.</p>
+            <ul class="feature-list">
+              <li class="feature-item">
+                <h4 data-i18n="p2Card1Title">Kiểm tra gõ từ — 6 hạng</h4>
+                <p data-i18n="p2Card1Desc">Chinh phục từ Tập sự, Cơ bản, Trung cấp, Nâng cao, Chuyên gia đến Bậc thầy với 4 mốc thời gian: 15s, 30s, 60s và 120s.</p>
+              </li>
+              <li class="feature-item">
+                <h4 data-i18n="p2Card2Title">Kiểm tra văn bản</h4>
+                <p data-i18n="p2Card2Desc">Gõ trọn đoạn dài có chữ hoa, chữ số, dấu thanh và dấu câu theo 3 mức độ khó (Dễ, Thường, Khó) và 3 độ dài (Ngắn, Trung bình, Dài).</p>
+              </li>
+              <li class="feature-item">
+                <h4 data-i18n="p2Card3Title">Ngưỡng đạt tăng dần hợp lý</h4>
+                <p data-i18n="p2Card3Desc">Tốc độ tối thiểu từ 10 đến 45 WPM (tiếng Việt) hoặc 12 đến 52 WPM (tiếng Anh), cùng độ chính xác yêu cầu từ 90% đến 96%.</p>
+              </li>
+              <li class="feature-item">
+                <h4 data-i18n="p2Card4Title">Chấm điểm công bằng</h4>
+                <p data-i18n="p2Card4Desc">Chống dán văn bản và lọc kết quả bất thường để mọi kỷ lục WPM và trạng thái vượt hạng phản ánh đúng tốc độ gõ thật.</p>
+              </li>
+            </ul>
+          </div>
+          <div class="panel-visual">
+            <div class="shot-frame panel-shot">
+              <img src="./assets/screens/vi/speedtest.webp" data-screen="speedtest" alt="Màn hình kiểm tra tốc độ WPM" width="520" height="1167" loading="lazy" />
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab 3: Games -->
+        <div id="panel-games" class="feature-panel" role="tabpanel">
+          <div>
+            <div class="panel-kicker orange" data-i18n="p3Kicker">Vừa chơi vừa luyện phản xạ</div>
+            <h3 class="panel-title" data-i18n="p3Title">2 trò chơi gõ phím giúp giữ hứng thú mỗi ngày</h3>
+            <p class="panel-desc" data-i18n="p3Desc">Đổi gió sau các bài học bằng hai trò chơi tốc độ giúp rèn phản xạ gõ phím và giữ độ chính xác dưới áp lực thời gian.</p>
+            <ul class="feature-list">
+              <li class="feature-item">
+                <h4 data-i18n="p3Card1Title">Bảo vệ thành (Typing Defense)</h4>
+                <p data-i18n="p3Card1Desc">Gõ đúng từ trên xe tăng địch để pháo đài 3 nòng khai hỏa, bảo vệ căn cứ qua 3 đợt tấn công kịch tính mỗi màn.</p>
+              </li>
+              <li class="feature-item">
+                <h4 data-i18n="p3Card2Title">Lái xe vượt ải (Typing Survival)</h4>
+                <p data-i18n="p3Card2Desc">Phản xạ trên cao tốc 4 làn — gõ lệnh đổi làn, bắn đại pháo và bật khiên năng lượng để vượt chướng ngại vật và nối combo.</p>
+              </li>
+              <li class="feature-item">
+                <h4 data-i18n="p3Card3Title">5 màn &amp; 3 mức độ khó</h4>
+                <p data-i18n="p3Card3Desc">Tùy chọn Dễ, Thường hoặc Khó với nhịp độ và độ khó tăng dần, phù hợp cả người mới bắt đầu lẫn người đã gõ nhanh.</p>
+              </li>
+              <li class="feature-item">
+                <h4 data-i18n="p3Card4Title">Lưu kỷ lục &amp; tùy chọn hồi sinh</h4>
+                <p data-i18n="p3Card4Desc">Ghi nhận điểm cao nhất, chuỗi combo và kết quả thắng/thua trong mục Thống kê. Có thể chủ động chọn xem quảng cáo có thưởng để hồi sinh khi muốn.</p>
+              </li>
+            </ul>
+          </div>
+          <div class="panel-visual">
+            <div class="dual-shots">
+              <div class="shot-frame">
+                <img src="./assets/screens/vi/defense.webp" data-screen="defense" alt="Trò chơi Bảo vệ thành" width="520" height="1167" loading="lazy" />
+              </div>
+              <div class="shot-frame">
+                <img src="./assets/screens/vi/survival.webp" data-screen="survival" alt="Trò chơi Lái xe vượt ải" width="520" height="1167" loading="lazy" />
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab 4: Stats & Habits -->
+        <div id="panel-stats" class="feature-panel" role="tabpanel">
+          <div>
+            <div class="panel-kicker success" data-i18n="p4Kicker">Theo dõi tiến bộ dài hạn</div>
+            <h3 class="panel-title" data-i18n="p4Title">Thống kê trực quan &amp; duy trì thói quen luyện tập</h3>
+            <p class="panel-desc" data-i18n="p4Desc">Quan sát rõ sự tiến bộ qua từng ngày và biến vài phút luyện gõ mỗi ngày thành thói quen bền vững.</p>
+            <ul class="feature-list">
+              <li class="feature-item">
+                <h4 data-i18n="p4Card1Title">Biểu đồ tốc độ &amp; độ chính xác</h4>
+                <p data-i18n="p4Card1Desc">Theo dõi WPM trung bình, kỷ lục cao nhất, độ chính xác, tổng thời gian luyện, từ hay sai và lịch sử chi tiết từng phiên.</p>
+              </li>
+              <li class="feature-item">
+                <h4 data-i18n="p4Card2Title">Mục tiêu ngày &amp; Streak</h4>
+                <p data-i18n="p4Card2Desc">Đặt mục tiêu phút luyện mỗi ngày, giữ chuỗi ngày liên tiếp và bật thông báo nhắc học cục bộ theo khung giờ bạn chọn.</p>
+              </li>
+              <li class="feature-item">
+                <h4 data-i18n="p4Card3Title">Xuất báo cáo PDF</h4>
+                <p data-i18n="p4Card3Desc">Tạo tệp PDF tóm tắt thành tích để lưu vào thiết bị (Downloads/TypingMobile) hoặc chia sẻ khi cần.</p>
+              </li>
+              <li class="feature-item">
+                <h4 data-i18n="p4Card4Title">Giao diện Sáng / Tối dịu mắt</h4>
+                <p data-i18n="p4Card4Desc">Hỗ trợ chế độ Sáng, Tối (Dark Mode) và Theo hệ thống, giúp luyện gõ thoải mái cả ban ngày lẫn buổi tối.</p>
+              </li>
+            </ul>
+          </div>
+          <div class="panel-visual">
+            <div class="shot-frame panel-shot">
+              <img src="./assets/screens/vi/stats.webp" data-screen="stats" alt="Màn hình thống kê và biểu đồ" width="520" height="1167" loading="lazy" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 5. 5-LEVEL ROADMAP & STAR GRADING ==================== -->
+    <section id="roadmap" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow" data-i18n="roadmapEyebrow">Lộ trình 5 cấp độ</div>
+          <h2 class="section-title" data-i18n="roadmapTitle">Học có hệ thống từ nền tảng đến tốc độ cao</h2>
+          <p class="section-desc" data-i18n="roadmapDesc">Mỗi cấp độ chia thành các bài học ngắn gọn dễ luyện mỗi ngày và kết thúc bằng một bài tổng kết có bấm giờ.</p>
+        </div>
+
+        <div class="roadmap-layout">
+          <ol class="level-list">
+            <li class="level-card">
+              <div class="level-num">01</div>
+              <div>
+                <h3 data-i18n="lvl1Title">Cấp 1 — Nền tảng gõ phím &amp; làm quen bố cục</h3>
+                <p data-i18n="lvl1Desc">Làm quen vùng phím giữa, với hàng trên, hàng dưới và phím mép; rèn nhịp gõ đều và hạn chế trượt phím kề.</p>
+              </div>
+            </li>
+            <li class="level-card">
+              <div class="level-num">02</div>
+              <div>
+                <h3 data-i18n="lvl2Title">Cấp 2 — Chữ biến thể &amp; dấu thanh</h3>
+                <p data-i18n="lvl2Desc">Rèn phản xạ gõ đ, â, ê, ô, ă, ơ, ư, thanh điệu tiếng Việt và ghép vần có dấu (ở bản tiếng Anh: cụm phím, từ dài và cụm từ ngắn).</p>
+              </div>
+            </li>
+            <li class="level-card">
+              <div class="level-num">03</div>
+              <div>
+                <h3 data-i18n="lvl3Title">Cấp 3 — Tầng phím phụ &amp; câu thực tế</h3>
+                <p data-i18n="lvl3Desc">Chuyển tầng viết hoa, chữ số, dấu câu và ký hiệu công việc/email trong các câu giao tiếp thực tế.</p>
+              </div>
+            </li>
+            <li class="level-card">
+              <div class="level-num">04</div>
+              <div>
+                <h3 data-i18n="lvl4Title">Cấp 4 — Phím xuống dòng &amp; bố cục nhiều dòng</h3>
+                <p data-i18n="lvl4Desc">Luyện danh sách theo dòng, mẫu thông tin có nhãn, thư ngắn và tin nhắn nhiều dòng mạch lạc.</p>
+              </div>
+            </li>
+            <li class="level-card">
+              <div class="level-num">05</div>
+              <div>
+                <h3 data-i18n="lvl5Title">Cấp 5 — Tăng tải hiệu suất</h3>
+                <p data-i18n="lvl5Desc">Bài tập nước rút, câu dài liền mạch, cụm phím dày dấu và số liệu mật độ cao để giữ tốc độ lẫn sức bền.</p>
+              </div>
+            </li>
+          </ol>
+
+          <aside class="stars-card">
+            <h3 data-i18n="starsTitle">Cách chấm 1–3 sao bài tổng kết</h3>
+            <p data-i18n="starsDesc">Bài tổng kết cuối mỗi cấp độ có bấm giờ và đánh giá đồng thời cả tốc độ thực (Net WPM) lẫn độ chính xác.</p>
+
+            <div class="star-tiers">
+              <div class="star-tier">
+                <span class="star-icons" aria-label="1 star">★☆☆</span>
+                <span class="star-label" data-i18n="star1Label">Đạt chuẩn</span>
+              </div>
+              <div class="star-tier">
+                <span class="star-icons" aria-label="2 stars">★★☆</span>
+                <span class="star-label" data-i18n="star2Label">Làm chủ</span>
+              </div>
+              <div class="star-tier">
+                <span class="star-icons" aria-label="3 stars">★★★</span>
+                <span class="star-label" data-i18n="star3Label">Xuất sắc</span>
+              </div>
+            </div>
+
+            <p class="star-note" data-i18n="starsNote">
+              Quy tắc mở khóa: Hoàn thành trong thời gian quy định và đạt tối thiểu 1★ để mở khóa cấp độ tiếp theo. Hết giờ hoặc dưới ngưỡng 1★ sẽ tính 0★.
+            </p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 6. SCREENSHOT GALLERY ==================== -->
+    <section id="gallery" class="section section-band">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow" data-i18n="galleryEyebrow">Giao diện thực tế</div>
+          <h2 class="section-title" data-i18n="galleryTitle">Ảnh chụp màn hình trực tiếp từ ứng dụng</h2>
+          <p class="section-desc" data-i18n="galleryDesc">Chạm hoặc nhấp vào bất kỳ ảnh nào để phóng to. Mọi ảnh đều được chụp trực tiếp từ ứng dụng ở chế độ tối.</p>
+        </div>
+
+        <div id="gallery-grid" class="gallery-grid">
+          <figure class="gallery-item">
+            <button type="button" class="gallery-thumb" data-i18n-aria="capHome" aria-label="Màn hình chính &amp; Tiến độ">
+              <img src="./assets/screens/vi/home.webp" data-screen="home" alt="Màn hình chính &amp; Tiến độ" width="520" height="1167" loading="lazy" />
+            </button>
+            <figcaption class="gallery-caption" data-i18n="capHome">Màn hình chính &amp; Tiến độ</figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <button type="button" class="gallery-thumb" data-i18n-aria="capRoadmap" aria-label="Chi tiết lộ trình bài học">
+              <img src="./assets/screens/vi/roadmap.webp" data-screen="roadmap" alt="Chi tiết lộ trình bài học" width="520" height="1167" loading="lazy" />
+            </button>
+            <figcaption class="gallery-caption" data-i18n="capRoadmap">Chi tiết lộ trình bài học</figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <button type="button" class="gallery-thumb" data-i18n-aria="capPractice" aria-label="Luyện gõ phản hồi trực tiếp">
+              <img src="./assets/screens/vi/practice.webp" data-screen="practice" alt="Luyện gõ phản hồi trực tiếp" width="520" height="1167" loading="lazy" />
+            </button>
+            <figcaption class="gallery-caption" data-i18n="capPractice">Luyện gõ phản hồi trực tiếp</figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <button type="button" class="gallery-thumb" data-i18n-aria="capAssessment" aria-label="Kết quả tổng kết chấm sao">
+              <img src="./assets/screens/vi/assessment.webp" data-screen="assessment" alt="Kết quả tổng kết chấm sao" width="520" height="1167" loading="lazy" />
+            </button>
+            <figcaption class="gallery-caption" data-i18n="capAssessment">Kết quả tổng kết chấm sao</figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <button type="button" class="gallery-thumb" data-i18n-aria="capSpeed" aria-label="Kiểm tra tốc độ WPM">
+              <img src="./assets/screens/vi/speedtest.webp" data-screen="speedtest" alt="Kiểm tra tốc độ WPM" width="520" height="1167" loading="lazy" />
+            </button>
+            <figcaption class="gallery-caption" data-i18n="capSpeed">Kiểm tra tốc độ WPM</figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <button type="button" class="gallery-thumb" data-i18n-aria="capDefense" aria-label="Trò chơi Bảo vệ thành">
+              <img src="./assets/screens/vi/defense.webp" data-screen="defense" alt="Trò chơi Bảo vệ thành" width="520" height="1167" loading="lazy" />
+            </button>
+            <figcaption class="gallery-caption" data-i18n="capDefense">Trò chơi Bảo vệ thành</figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <button type="button" class="gallery-thumb" data-i18n-aria="capSurvival" aria-label="Trò chơi Lái xe vượt ải">
+              <img src="./assets/screens/vi/survival.webp" data-screen="survival" alt="Trò chơi Lái xe vượt ải" width="520" height="1167" loading="lazy" />
+            </button>
+            <figcaption class="gallery-caption" data-i18n="capSurvival">Trò chơi Lái xe vượt ải</figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <button type="button" class="gallery-thumb" data-i18n-aria="capStats" aria-label="Thống kê &amp; Biểu đồ tiến bộ">
+              <img src="./assets/screens/vi/stats.webp" data-screen="stats" alt="Thống kê &amp; Biểu đồ tiến bộ" width="520" height="1167" loading="lazy" />
+            </button>
+            <figcaption class="gallery-caption" data-i18n="capStats">Thống kê &amp; Biểu đồ tiến bộ</figcaption>
+          </figure>
+        </div>
+
+        <p class="gallery-hint" data-i18n="galleryHint">Vuốt ngang để xem thêm · Chạm vào ảnh để phóng to</p>
+      </div>
+    </section>
+
+    <!-- ==================== 7. PRIVACY & FAIRNESS ==================== -->
+    <section id="privacy" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow" data-i18n="privacyEyebrow">Riêng tư &amp; Công bằng</div>
+          <h2 class="section-title" data-i18n="privacyTitle">Minh bạch dữ liệu, tôn trọng quyền riêng tư của bạn</h2>
+          <p class="section-desc" data-i18n="privacyDesc">Mọi nội dung dưới đây khớp trực tiếp với cơ chế hoạt động của ứng dụng, Chính sách bảo mật và mục An toàn dữ liệu trên Google Play.</p>
+        </div>
+
+        <div class="trust-grid">
+          <article class="trust-card">
+            <div class="trust-icon success" aria-hidden="true">
+              <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="5" y="2" width="14" height="20" rx="2" ry="2" />
+                <line x1="12" y1="18" x2="12.01" y2="18" />
+              </svg>
+            </div>
+            <div>
+              <h3 data-i18n="trust1Title">Dữ liệu luyện gõ lưu cục bộ trên máy</h3>
+              <p data-i18n="trust1Desc">Tiến độ, lịch sử phiên gõ, thống kê lỗi và hồ sơ hiển thị nằm gọn trong bộ nhớ riêng trên thiết bị Android. Không yêu cầu tài khoản, không vận hành máy chủ riêng, không gửi nội dung gõ đi đâu và không tích hợp Firebase Analytics hay Crashlytics.</p>
+            </div>
+          </article>
+
+          <article class="trust-card">
+            <div class="trust-icon indigo" aria-hidden="true">
+              <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+              </svg>
+            </div>
+            <div>
+              <h3 data-i18n="trust2Title">Không phải bàn phím hệ thống</h3>
+              <p data-i18n="trust2Desc">Bạn gõ bằng bàn phím có sẵn của điện thoại ngay bên trong các màn hình luyện tập. Ứng dụng tuyệt đối không đọc, không ghi lại và không theo dõi những gì bạn gõ ở ứng dụng khác.</p>
+            </div>
+          </article>
+
+          <article class="trust-card">
+            <div class="trust-icon amber" aria-hidden="true">
+              <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10" />
+                <line x1="12" y1="16" x2="12" y2="12" />
+                <line x1="12" y1="8" x2="12.01" y2="8" />
+              </svg>
+            </div>
+            <div>
+              <h3 data-i18n="trust3Title">Hiển thị quảng cáo Google AdMob minh bạch</h3>
+              <p data-i18n="trust3Desc">Để duy trì ứng dụng miễn phí, app dùng Google AdMob với 3 định dạng: biểu ngữ (không hiện lúc đang gõ), xen kẽ (giới hạn tần suất sau phiên luyện) và có thưởng (chỉ hiện khi bạn chủ động chọn xem để hồi sinh trong game), có Google UMP quản lý đồng thuận — khớp khai báo An toàn dữ liệu trên CH Play.</p>
+            </div>
+          </article>
+
+          <article class="trust-card">
+            <div class="trust-icon teal" aria-hidden="true">
+              <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                <polyline points="22 4 12 14.01 9 11.01" />
+              </svg>
+            </div>
+            <div>
+              <h3 data-i18n="trust4Title">Chấm điểm công bằng &amp; tin cậy</h3>
+              <p data-i18n="trust4Desc">Áp dụng cơ chế chống dán văn bản &amp; lọc kết quả bất thường để mọi kỷ lục WPM, sao tổng kết và biểu đồ thống kê phản ánh đúng tốc độ gõ thật của bạn.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="privacy-bar">
+          <p data-i18n="privacyBarText">Dành cho người dùng từ đủ 13 tuổi trở lên. Xem đầy đủ quy định về quyền Android, Google AdMob và quyền kiểm soát dữ liệu:</p>
+          <a class="btn btn-secondary btn-sm" href="https://tuysinhmong-tsm.github.io/privacy-policy/" target="_blank" rel="noopener noreferrer" data-privacy-link data-i18n="privacyBarBtn">Đọc Chính sách bảo mật</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 8. FAQ ==================== -->
+    <section id="faq" class="section section-band">
+      <div class="container">
+        <div class="section-head center">
+          <div class="eyebrow" data-i18n="faqEyebrow">Câu hỏi thường gặp</div>
+          <h2 class="section-title" data-i18n="faqTitle">Giải đáp nhanh trước khi tải ứng dụng</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary data-i18n="faq1Q">Ứng dụng có miễn phí không và có quảng cáo không?</summary>
+            <div class="faq-answer">
+              <p data-i18n="faq1A">Có, ứng dụng tải miễn phí và không yêu cầu đăng ký tài khoản. Để duy trì phát triển, app tích hợp Google AdMob gồm 3 định dạng: quảng cáo biểu ngữ tại một số màn hình (không hiển thị trong lúc đang gõ), quảng cáo xen kẽ giới hạn tần suất sau khi kết thúc phiên, và quảng cáo có thưởng chỉ hiện khi bạn chủ động chọn xem để nhận lượt hồi sinh trong trò chơi.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary data-i18n="faq2Q">Vì sao một số lượt kiểm tra báo "không hợp lệ" hoặc không tính vào kỷ lục?</summary>
+            <div class="faq-answer">
+              <p data-i18n="faq2A">Để đảm bảo công bằng, hệ thống chống dán văn bản / tự điền hàng loạt và lọc kết quả bất thường: lượt có tốc độ vượt ngưỡng gõ cảm ứng hợp lệ (&gt; 90 WPM) hoặc chưa đủ số ký tự tối thiểu vẫn hiển thị số liệu tham khảo nhưng không tính đạt hạng hay lưu kỷ lục. Ngoài ra, mốc nhanh 15 giây dùng để khởi động (chỉ lưu kỷ lục 15s khi độ chính xác ≥ 90%) — hãy chọn từ 30 giây trở lên để vượt hạng.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary data-i18n="faq3Q">Dữ liệu luyện tập lưu ở đâu? Cách xóa dữ liệu hoặc lưu thành tích thế nào?</summary>
+            <div class="faq-answer">
+              <p data-i18n="faq3A">Toàn bộ dữ liệu luyện tập được lưu cục bộ trên thiết bị Android của bạn; ứng dụng tắt sao lưu đám mây tự động và không lưu dữ liệu người dùng trên máy chủ. Bạn có thể đặt lại tiến trình hoặc đặt lại toàn bộ dữ liệu ngay trong Cài đặt, hoặc gỡ ứng dụng để xóa sạch. Khi muốn lưu giữ/chia sẻ thành tích, bạn có thể xuất báo cáo PDF (lưu tại Downloads/TypingMobile; tệp PDF dùng để xem/in, không dùng để nhập lại khôi phục).</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary data-i18n="faq4Q">Ứng dụng có dùng được khi không có Internet không?</summary>
+            <div class="faq-answer">
+              <p data-i18n="faq4A">Có. Toàn bộ lộ trình 5 cấp độ, bài tổng kết, thư viện văn bản, luyện lỗi sai, kiểm tra tốc độ WPM và cả 2 trò chơi đều hoạt động mượt khi ngoại tuyến. Kết nối Internet chỉ dùng để tải quảng cáo Google AdMob hoặc khi bạn chủ động mở trang Google Play.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary data-i18n="faq5Q">Có luyện được cả tiếng Việt và tiếng Anh không? Có nhập được tệp văn bản riêng không?</summary>
+            <div class="faq-answer">
+              <p data-i18n="faq5A">Có. Ứng dụng hỗ trợ song ngữ tiếng Việt và tiếng Anh với lộ trình, lịch sử, thống kê lỗi và kỷ lục tách biệt hoàn toàn. Trong mục Luyện văn bản, bạn cũng có thể dán đoạn văn hoặc nhập tệp TXT, DOCX, DOC, PDF, MD, HTML... để luyện ngay trên máy (ứng dụng chỉ đối chiếu trong phiên, không lưu nguyên bản tệp).</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 9. DEVELOPER & FINAL CTA ==================== -->
+    <section id="developer" class="section">
+      <div class="container">
+        <div class="dev-cta-grid">
+          <div class="dev-card">
+            <div>
+              <div class="eyebrow" data-i18n="devEyebrow">Nhà phát triển &amp; Hỗ trợ</div>
+              <h3 data-i18n="devTitle">Đại Mộng Trường Sinh</h3>
+              <p data-i18n="devDesc">Ứng dụng được xây dựng và duy trì với tiêu chí rõ ràng, dễ dùng và tôn trọng quyền riêng tư người dùng. Nếu bạn phát hiện lỗi hoặc có góp ý tính năng, vui lòng gửi email cho chúng tôi.</p>
+            </div>
+
+            <div class="dev-meta">
+              <div class="dev-row">
+                <strong data-i18n="devLabelName">Nhà phát triển:</strong>
+                <span>Đại Mộng Trường Sinh</span>
+              </div>
+              <div class="dev-row">
+                <strong data-i18n="devLabelEmail">Email hỗ trợ:</strong>
+                <a class="email-link" href="mailto:tuysinhmong@gmail.com">tuysinhmong@gmail.com</a>
+                <button type="button" id="copy-email-btn" class="copy-btn" data-i18n="copyEmail">Sao chép</button>
+              </div>
+              <div class="dev-row">
+                <strong data-i18n="devLabelPlatform">Nền tảng:</strong>
+                <span data-i18n="devPlatformVal">Android (Google Play)</span>
+              </div>
+              <div class="dev-row">
+                <strong data-i18n="devLabelVersion">Phiên bản:</strong>
+                <span>1.1.0</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="cta-card">
+            <div>
+              <div class="cta-app-row">
+                <img src="./assets/icon-128.webp" alt="Luyện gõ phím điện thoại" width="128" height="128" loading="lazy" />
+                <div>
+                  <strong class="cta-app-title" data-i18n="brandName">Luyện gõ phím điện thoại</strong>
+                  <span class="cta-app-sub" data-i18n="ctaAppSub">Android · Miễn phí · Song ngữ Việt / Anh</span>
+                </div>
+              </div>
+              <h3 data-i18n="ctaTitle">Bắt đầu luyện gõ phím điện thoại ngay hôm nay</h3>
+              <p data-i18n="ctaDesc">Chỉ cần vài phút mỗi ngày để nhắn tin, ghi chú và làm việc trên điện thoại nhanh hơn, ít lỗi sai hơn.</p>
+            </div>
+
+            <div>
+              <a class="btn btn-primary btn-play" href="https://play.google.com/store/apps/details?id=com.tdh.typingmobile" target="_blank" rel="noopener noreferrer">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M3.609 1.814L13.792 12 3.61 22.186a1.52 1.52 0 0 1-.61-1.225V3.039c0-.508.248-.956.609-1.225z" fill="#38BDF8" />
+                  <path d="M17.207 8.585L13.792 12l3.415 3.415 3.854-2.185c.715-.406.715-1.454 0-1.86l-3.854-2.785z" fill="#FBBF24" />
+                  <path d="M3.609 22.186L13.792 12l3.415 3.415-12.14 6.885c-.558.316-1.158.187-1.458-.114z" fill="#FB7185" />
+                  <path d="M17.207 8.585L5.067 1.7c-.558-.316-1.158-.187-1.458.114L13.792 12l3.415-3.415z" fill="#34D399" />
+                </svg>
+                <span class="play-btn-text">
+                  <span class="play-btn-sub" data-i18n="ctaPlaySub">Tải miễn phí trên</span>
+                  <span class="play-btn-main" data-i18n="ctaPlayMain">Google Play</span>
+                </span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div data-i18n="footerCopy">© 2026 Đại Mộng Trường Sinh.</div>
+      <div class="footer-links">
+        <a href="https://play.google.com/store/apps/details?id=com.tdh.typingmobile" target="_blank" rel="noopener noreferrer" data-i18n="footerPlay">Google Play</a>
+        <a href="https://tuysinhmong-tsm.github.io/privacy-policy/" target="_blank" rel="noopener noreferrer" data-privacy-link data-i18n="footerPolicy">Chính sách bảo mật</a>
+        <a href="mailto:tuysinhmong@gmail.com" data-i18n="footerContact">Liên hệ hỗ trợ</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Screenshot Lightbox -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Screenshot preview">
+    <button type="button" id="lightbox-close" class="lightbox-close" data-i18n-aria="lightboxCloseAria" aria-label="Đóng">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+        <line x1="18" y1="6" x2="6" y2="18" />
+        <line x1="6" y1="6" x2="18" y2="18" />
+      </svg>
+    </button>
+    <button type="button" id="lightbox-prev" class="lightbox-nav prev" data-i18n-aria="galleryPrevAria" aria-label="Ảnh trước">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6" /></svg>
+    </button>
+    <figure class="lightbox-stage">
+      <div class="lightbox-frame">
+        <img id="lightbox-img" src="./assets/screens/vi/home.webp" alt="" />
+      </div>
+      <figcaption id="lightbox-caption" class="lightbox-caption"></figcaption>
+    </figure>
+    <button type="button" id="lightbox-next" class="lightbox-nav next" data-i18n-aria="galleryNextAria" aria-label="Ảnh tiếp theo">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6" /></svg>
+    </button>
+  </div>
+
+  <script src="./script.js" defer></script>
+</body>
+</html>
